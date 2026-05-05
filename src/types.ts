@@ -1,5 +1,5 @@
 // src/types.ts
-export type Language = "zh" | "en";
+export type Language = "zh" | "en" | "ru";
 
 export interface JotSettings {
     saveFolder: string;
