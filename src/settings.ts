@@ -34,7 +34,7 @@ export class JotSettingTab extends PluginSettingTab {
                 .addOption("en", t('languageEn', this.plugin.lang))
                 .addOption("ru", t('languageRu', this.plugin.lang))
                 .setValue(this.plugin.settings.language)
-                .onChange(async (value: "zh" | "en") => {
+                .onChange(async (value: "zh" | "en" | "ru") => {
                     this.plugin.settings.language = value;
                     await this.plugin.saveSettings();
                     this.display();
