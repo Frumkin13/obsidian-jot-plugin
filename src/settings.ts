@@ -32,6 +32,7 @@ export class JotSettingTab extends PluginSettingTab {
             .addDropdown(dropdown => dropdown
                 .addOption("zh", t('languageZh', this.plugin.lang))
                 .addOption("en", t('languageEn', this.plugin.lang))
+                .addOption("ru", t('languageRu', this.plugin.lang))
                 .setValue(this.plugin.settings.language)
                 .onChange(async (value: "zh" | "en") => {
                     this.plugin.settings.language = value;
